@@ -1,0 +1,31 @@
+{
+  "name": "skin-type-quiz",
+  "version": "1.0.0",
+  "description": "This project is a skin type quiz that helps users determine their skin type based on a series of questions. The quiz is designed to provide personalized recommendations for skincare products based on the user's results.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.0",
+    "vite": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juaneshernandezma-ux/skin-Type-quiz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/juaneshernandezma-ux/skin-Type-quiz/issues"
+  },
+  "homepage": "https://github.com/juaneshernandezma-ux/skin-Type-quiz#readme"
+}
